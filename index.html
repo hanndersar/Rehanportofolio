@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Landing Page Pribadi - Portofolio dan Profil Mahasiswa Web Development">
+  <title>Myportofolio</title>
+
+  <!-- Font & CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Myportofolio</h1>
+    <p>Landing Page &mdash; Web Developer Enthusiast</p>
+    <nav aria-label="navigasi utama">
+      <a href="#hero" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skill</a>
+      <a href="#portfolio">Portofolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="main">
+    <section id="hero" class="hero fade-in">
+      <div class="hero-content">
+        <img src="pp.jpg" alt="Foto Profil" class="profile-pic">
+        <h2>Hi I’m <span class="highlight">Rehan</span></h2>
+        <p>Student &amp; Web Developer Enthusiast 🌱</p>
+        <a href="#portfolio" class="btn">See Archives</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about fade-in">
+      <h2>About Me</h2>
+      <p>
+        Saya adalah mahasiswa dengan minat di bidang teknologi, khususnya pengembangan web dan desain.
+        Selain itu saya juga menyukai kegiatan alam, menjelajah keindahan lingkungan yang menjadi inspirasi saya.
+        Bagi saya, teknologi dan alam sama-sama menjadi sumber solusi dan inspirasi untuk menciptakan sesuatu yang bermanfaat.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills fade-in">
+      <h2>Skill</h2>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-title">HTML &amp; CSS</div>
+          <div class="card-desc">Markup &amp; Styling</div>
+          <div class="card-tags"><span class="tag">Frontend</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="portfolio fade-in">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="a.jpg" alt="Foto 1" class="gallery-img">
+          <figcaption class="gallery-caption">Document Mt Salak</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="b.jpg" alt="Foto 2" class="gallery-img">
+          <figcaption class="gallery-caption">Document Mt Pangrango</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="c.jpg" alt="Foto 3" class="gallery-img">
+          <figcaption class="gallery-caption">Document Mt Agung</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact fade-in">
+      <h2>View Contact</h2>
+      <form class="contact-form" action="#" method="post" aria-label="Form kontak">
+        <input id="name" name="name" type="text" placeholder="Nama" required>
+        <input id="email" name="email" type="email" placeholder="Email" required>
+        <textarea id="message" name="message" placeholder="Pesan..." rows="4" required></textarea>
+        <button type="submit" class="btn">Kirim</button>
+      </form>
+
+      <div class="socials">
+        <a href="https://share.google/G6Yl3E2EDS7ZqS8jJ" aria-label="GitHub">GitHub</a>
+        <a href="https://www.instagram.com/ryhnhbtlh?igsh=eWNsYXF6Y3IxM2t2" aria-label="Instagram">Instagram</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 Dibuat oleh Mhmdryhn</p>
+    </footer>
+  </main>
+</body>
+</html>
